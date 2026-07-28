@@ -1,4 +1,4 @@
-# Portal Alumni SMK Negeri 7 Kendari
+# Portal AlumniGabungan SMK Negeri 7 Kendari
 
 Website statis sederhana yang siap di-deploy ke platform hosting seperti GitHub Pages, Netlify, atau Vercel.
 
